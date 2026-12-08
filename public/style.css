@@ -1077,3 +1077,94 @@
     row-gap:18px!important;
   }
 }
+
+/* ===== V21 certifications, address and header alignment (2026-12-08) ===== */
+/* Center the desktop menu on the viewport while keeping the AGrowth logo at left. */
+@media(min-width:901px){
+  .nav-wrap{position:relative!important;justify-content:flex-start!important;}
+  .nav-links{position:absolute!important;left:50%!important;top:50%!important;transform:translate(-50%,-50%)!important;justify-content:center!important;}
+}
+
+/* HOME: add concise certification evidence inside the existing Rwanda Standard Quality section. */
+.quality-band .container{display:block;}
+.home-cert-strip{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 1px minmax(0,1fr);
+  align-items:center;
+  gap:42px;
+  padding:34px 52px 18px;
+  margin:28px auto 0;
+  max-width:1450px;
+  color:#fff;
+}
+.home-cert-item{display:flex;align-items:center;justify-content:center;gap:34px;min-width:0;}
+.home-cert-logo{display:block;flex:0 0 auto;object-fit:contain;}
+.home-cert-logo-iso{width:132px;height:132px;}
+.home-cert-logo-smark{width:210px;height:118px;}
+.home-cert-item h3{font-size:28px;line-height:1.2;margin:0 0 7px;font-weight:700;color:#fff;}
+.home-cert-item p{font-size:18px;line-height:1.45;margin:0;color:#fff;}
+.home-cert-divider{width:1px;height:112px;background:rgba(255,255,255,.5);justify-self:center;}
+.home-cert-note{max-width:1260px;margin:5px auto 0;text-align:center;color:#fff;font-size:15px;line-height:1.6;font-style:italic;opacity:.94;}
+
+/* Our Story collage: keep the newly added dryer clearly visible in the top-right cell. */
+.story-photo-b{object-position:center 48%!important;}
+
+/* PRODUCT: detailed certification block. */
+.certification-section{background:var(--cream);padding:34px 0 94px;scroll-margin-top:130px;}
+.certification-container{max-width:1560px;}
+.certification-heading{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:28px;margin:0 0 42px;}
+.certification-heading h2{font-size:42px;line-height:1.15;text-align:center;margin:0;white-space:nowrap;letter-spacing:-1.2px;}
+.cert-title-line{height:1px;background:var(--green);opacity:.85;}
+.certification-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;}
+.certification-card{display:grid;grid-template-columns:230px minmax(0,1fr);align-items:center;min-height:250px;border:1px solid #9ea99f;border-radius:15px;background:#f0efeb;padding:26px 34px;overflow:hidden;}
+.certification-logo-wrap{height:188px;display:flex;align-items:center;justify-content:center;padding-right:30px;border-right:1px solid #8da08f;}
+.certification-logo{display:block;object-fit:contain;max-width:100%;max-height:100%;}
+.certification-logo-iso{width:164px;height:170px;}
+.certification-logo-smark{width:205px;height:130px;}
+.certification-copy{padding-left:34px;}
+.certification-copy h3{font-size:30px;line-height:1.2;margin:0 0 8px;}
+.certification-copy p{font-size:18px;line-height:1.5;margin:4px 0;}
+.certification-copy .certification-subtitle{font-size:20px;margin:0 0 12px;font-weight:500;}
+.certification-note{text-align:center;font-size:16px;line-height:1.6;margin:24px auto 0;max-width:1300px;}
+
+@media(max-width:1180px){
+  .home-cert-strip{gap:24px;padding-inline:20px;}
+  .home-cert-item{gap:20px;}
+  .home-cert-logo-iso{width:105px;height:105px;}
+  .home-cert-logo-smark{width:170px;height:100px;}
+  .home-cert-item h3{font-size:22px;}
+  .home-cert-item p{font-size:15px;}
+  .certification-card{grid-template-columns:180px minmax(0,1fr);padding:24px;}
+  .certification-logo-wrap{padding-right:22px;}
+  .certification-copy{padding-left:24px;}
+}
+@media(max-width:900px){
+  .home-cert-strip{grid-template-columns:1fr;gap:24px;padding:28px 12px 14px;}
+  .home-cert-divider{width:min(520px,85%);height:1px;}
+  .home-cert-note{font-size:14px;padding-inline:12px;}
+  .certification-heading{grid-template-columns:1fr;gap:14px;}
+  .certification-heading .cert-title-line{display:none;}
+  .certification-heading h2{font-size:34px;white-space:normal;}
+  .certification-grid{grid-template-columns:1fr;}
+  .certification-card{grid-template-columns:180px minmax(0,1fr);}
+}
+@media(max-width:600px){
+  .home-cert-item{flex-direction:column;text-align:center;gap:14px;}
+  .home-cert-logo-iso{width:112px;height:112px;}
+  .home-cert-logo-smark{width:190px;height:102px;}
+  .certification-section{padding:20px 0 62px;}
+  .certification-card{grid-template-columns:1fr;text-align:center;padding:26px 20px;}
+  .certification-logo-wrap{height:150px;padding:0 0 22px;border-right:0;border-bottom:1px solid #8da08f;}
+  .certification-copy{padding:22px 0 0;}
+  .certification-copy h3{font-size:26px;}
+  .certification-copy p{font-size:16px;}
+  .certification-copy .certification-subtitle{font-size:18px;}
+  .certification-note{font-size:14px;}
+}
+
+
+/* Keep the centered desktop navigation collision-free on compact laptop widths. */
+@media(min-width:901px) and (max-width:1100px){
+  .brand img{width:150px!important;height:62px!important;}
+  .nav-links{gap:24px!important;font-size:14px!important;}
+}
