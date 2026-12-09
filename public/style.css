@@ -1168,3 +1168,92 @@
   .brand img{width:150px!important;height:62px!important;}
   .nav-links{gap:24px!important;font-size:14px!important;}
 }
+
+
+/* ===== V22 final certification and navigation refinements (2026-12-08) ===== */
+/* Desktop: center the menu within the space remaining after the AGrowth logo. */
+@media(min-width:901px){
+  .nav-wrap{
+    position:relative!important;
+    display:flex!important;
+    align-items:center!important;
+    justify-content:flex-start!important;
+  }
+  .brand{
+    flex:0 0 235px!important;
+    width:235px!important;
+  }
+  .nav-links{
+    position:static!important;
+    left:auto!important;
+    top:auto!important;
+    transform:none!important;
+    flex:1 1 auto!important;
+    min-width:0!important;
+    justify-content:center!important;
+  }
+}
+
+/* Use the selected official-looking certification assets without distortion. */
+.home-cert-logo-iso,
+.certification-logo-iso{
+  object-fit:contain!important;
+}
+.home-cert-logo-smark{
+  width:230px!important;
+  height:130px!important;
+  object-fit:contain!important;
+}
+.certification-logo-smark{
+  width:220px!important;
+  height:150px!important;
+  object-fit:contain!important;
+}
+
+/* PRODUCT ISO standard: label on its own line, full standard below it. */
+.certification-standard-iso strong,
+.certification-standard-iso span{
+  display:block;
+}
+.certification-standard-iso span{
+  margin-top:2px;
+}
+
+/* PRODUCT certification closing statement: larger and one line on desktop. */
+.certification-note{
+  max-width:none!important;
+  width:100%!important;
+  font-size:18px!important;
+  line-height:1.55!important;
+  white-space:nowrap;
+  margin-top:26px!important;
+}
+
+@media(min-width:901px) and (max-width:1180px){
+  .brand{
+    flex-basis:175px!important;
+    width:175px!important;
+  }
+  .nav-links{
+    gap:24px!important;
+    font-size:14px!important;
+  }
+}
+
+@media(max-width:1180px){
+  .home-cert-logo-smark{width:190px!important;height:112px!important;}
+  .certification-logo-smark{width:190px!important;height:132px!important;}
+}
+
+@media(max-width:900px){
+  .certification-note{
+    white-space:normal;
+    font-size:16px!important;
+  }
+}
+
+@media(max-width:600px){
+  .home-cert-logo-smark{width:205px!important;height:120px!important;}
+  .certification-logo-smark{width:200px!important;height:136px!important;}
+  .certification-note{font-size:15px!important;}
+}
