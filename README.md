@@ -1,21 +1,14 @@
-# AGrowth Website V21
+# AGrowth Website V22
 
-V21 is based on V20 and preserves the existing Cloudflare Worker setup, clean URLs, SEO metadata, page animations, product-card spacing, enquiry form, and responsive layout.
+V22 is based on V21 and preserves the Cloudflare Worker setup, clean URLs, SEO metadata, animations, product-card spacing, enquiry form, responsive layout, updated address, Home quality section, Product certification section, and Our Story dryer image.
 
-## V21 updates
-- Updated official address across all visible footers, Contact page, and Organization JSON-LD:
-  - Plot No. 1509, Kayumba, Musave,
-  - Bumbogo (KSEZ Area), Kigali, Rwanda
-- Centered the desktop top navigation while keeping the AGrowth logo at left.
-- Home: integrated quality certifications into the existing RWANDA Standard Quality section.
-  - RSB Single Quality Mark / ISO 22000 Certified
-  - RSB Standardization Mark / RSB S-Mark Certified
-  - Learn About Quality links to the detailed certification block on Product.
-- Product: added a detailed Certified Quality & Food Safety block after Product Details.
-  - ISO 22000: standard and certificate number
-  - RSB S-Mark: standard and certificate number
-- Home Our Story collage: replaced the top-right warehouse image with the selected brightened dryer/equipment photo.
-- Added certification assets under `public/assets/`.
+## V22 updates
+- Home and Product: replaced the S-Mark asset with the latest approved transparent RSB Standardisation Mark image.
+- Home and Product: use the selected RSB Single Quality Mark for ISO 22000.
+- Desktop header: navigation is centered within the remaining header space after accounting for the AGrowth logo area.
+- Product ISO certification: `Standard:` is displayed on its own line, followed by `RS ISO 22000: 2018/Amd 1: 2024`.
+- Product certification closing statement remains unchanged, is slightly larger, and stays on one line at desktop widths.
+- Cache-busting references updated to V22.
 
 ## Deployment
-Use the same Cloudflare deployment workflow as the prior version. The site remains rooted in `public/` and uses `src/index.js` for the enquiry API.
+Use the same Cloudflare deployment workflow as prior versions. The site remains rooted in `public/` and uses `src/index.js` for the enquiry API.
