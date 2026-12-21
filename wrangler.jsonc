@@ -17,5 +17,14 @@
       "name": "EMAIL",
       "destination_address": "agrowth.adm@gmail.com"
     }
-  ]
+  ],
+  // Preview builds for pull requests (npx wrangler preview) need their own bindings.
+  "previews": {
+    "send_email": [
+      {
+        "name": "EMAIL",
+        "destination_address": "agrowth.adm@gmail.com"
+      }
+    ]
+  }
 }
